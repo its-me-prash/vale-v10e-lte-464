@@ -83,7 +83,7 @@
 <p>No verified full image, package checksum or recovery procedure for this build as of 22 December 2026. A delta update may require a particular source build. When reporting an update, include source and target builds, official URL and SHA-256 if available.</p>
 <pre>V10E_LTE_464_V001_20260827-1421
 VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys</pre>
-<a href="https://www.vale.de/service">VALE Support ↗</a></section>
+<a href="https://www.vale.de/service">VALE Support ↗</a><a href="#stock-check">Check device code and target build ↓</a></section>
 <section id="oem">
 <h2><small>04</small>Who built it?</h2>
 <p>Android names VALE as manufacturer. The FOTA configuration and certificates point to Incar in Shenzhen for software integration. The OTA certificate uses the domain incartech.cn. The update app and factory test app share a separate Incar certificate.</p>
@@ -105,9 +105,26 @@ VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys<
 <ul>
 <li><a href="https://browser.geekbench.com/v7/cpu/1007017">Teclast P50T</a> · <a href="https://en.teclast.com/P/P50T">11″</a></li>
 <li><a href="https://browser.geekbench.com/v7/cpu/1008849">ALLDOCUBE iPlay 80 mini</a> · <a href="https://www.alldocube.com/en/parm/iplay80mini-parm/">8.68″ · 800 × 1340</a></li>
-<li><a href="https://browser.geekbench.com/v6/cpu/19349497">PROTON Power 60</a> · <a href="https://browser.geekbench.com/v6/cpu/18720120">LAVA LZX422</a> · PCB and peripherals unknown</li>
 </ul>
-<p>The first two screen sizes differ from the 10.1″ VALE. For the other candidates we need PCB revision, panel, touch controller and radio evidence. No cross-flashing.</p>
+<h3 id="blackview-proton-lava">Blackview, PROTON and LAVA</h3>
+<p><strong>No confirmed hardware twin.</strong> Some phones also report the T610 and board code <code>ums512_1h10</code>. Those two fields alone cannot establish firmware compatibility.</p>
+<ul>
+<li><strong>Blackview Tab 15.</strong> The <a href="https://browser.geekbench.com/v6/cpu/19072452">board code</a> matches. According to <a href="https://store.blackview.hk/products/tab15-price">Blackview</a> the T610 tablet has a 10.5-inch screen, 8 GB RAM and 128 GB storage. Our VALE has a 10.1-inch screen, 4 GB physical RAM and 64 GB storage.</li>
+<li><strong>Blackview WAVE 3.</strong> <a href="https://browser.geekbench.com/v7/gpu/293237">Geekbench</a> also reports Android 16, T610 and the same board code. The <a href="https://www.blackview.hk/products/item/wave-3">manufacturer</a> identifies it as a 7-inch phone with a 1280 × 720 screen.</li>
+<li><strong>LAVA LZX422.</strong> Google lists the <a href="https://browser.geekbench.com/v6/cpu/18720120">benchmark match</a> as the Smart 4 Pro. <a href="https://www.gsmchoice.com/en/catalogue/lava/smart-4-pro/">GSMchoice</a> identifies a 6.75-inch smartphone with a 720 × 1570 display.</li>
+<li><strong>PROTON Power 60.</strong> Google confirms device code <code>Power_60</code>. <a href="https://browser.geekbench.com/v6/cpu/19349497">Geekbench</a> reports Android 16, T610, ums512_1h10 and 3.66 GB of visible RAM. Even the form factor remains open. We still need reliable display specifications, dimensions and PCB revision evidence.</li>
+</ul>
+<p><strong>Why Blackview appears in the TABWEE T90 records</strong></p>
+<p>The <a href="https://otachecker.com/device/TABWEE/T90">T90 catalog</a> lists two successive incremental updates. The Incar index above lists the first. The second appears in the <a href="https://otachecker.com/cert/c8be8fc1c5e1503fcd28306d21f7f1ff6e4ae4f27b35af2d098fb0cbe870d025?pg=3">Blackview certificate index</a>.</p>
+<pre>20250701 → 20251114   Incar       464.28 MB
+20251114 → 20260414   blackview   257.61 MB</pre>
+<p>Both entries concern the T90. They do not establish that Blackview manufactured the VALE or that the VALE accepts Blackview updates.</p>
+<h3 id="stock-check">Identifying stock firmware</h3>
+<p>The <a href="https://storage.googleapis.com/play_public/supported_devices.csv">Google Play device list (CSV)</a> lists V10E-LTE, V10E_464_LTE and V10E_LTE_464 separately. On our unit, LTE and 464 switch places between the device code and the build string.</p>
+<pre>ro.product.device   V10E_464_LTE
+ro.build.display.id V10E_LTE_464_V001_20260827
+ro.fota.version     V10E_LTE_464_V001_20260827-1421</pre>
+<p>VALE lists specifications, guides and declarations for 2023 and 2025. Those entries offer no recovery package for the 2026 promotion. A delta starting at V001 requires V001 to be installed already. Restoring V001 requires a verified full image targeting that build and hardware revision.</p>
 <p>Search scope · <a href="https://www.vale.de/downloads">VALE</a>, OTAChecker, FileHunts, public web results for V10E_464_LTE, V10E_LTE_464_V001_20260827 and V10E_LTE_464_V001_20260827-1421. No verified VALE full package or delta found. Public metadata only. No package was downloaded or independently verified.</p>
 </section>
 <section id="ota">
