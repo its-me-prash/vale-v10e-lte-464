@@ -74,15 +74,26 @@
 <section id="hardware">
 <h2><small>02</small>Hardware</h2>
 <p>Measured on one unit on 22 December 2026. Android reports Spreadtrum T610, platform ums512 and board ums512_1h10. Six CPU cores report part 0xd05 and two report 0xd0a. Both clusters allow 1.82 GHz, above the 1.6 GHz printed on the box. This is a configured limit.</p>
-<p>MemTotal is 3,831,000 kB (3.65 GiB visible to Linux), consistent with 4 GB physical RAM. Shared memory does not double physical RAM. The data volume reports 51G. Display 800 × 1280, Mali driver. Exact GPU, battery capacity and Widevine level still need independent verification.</p>
+<p>MemTotal is 3,831,000 kB (3.65 GiB visible to Linux), consistent with 4 GB physical RAM. Shared memory does not double physical RAM. The data volume reports 51G. Display 800 × 1280, Mali driver. Exact GPU and Widevine level remain unverified.</p>
 
-<a href="https://devcheck.app/devices/vale/v10e_464_lte">DevCheck ↗</a></section>
+<a href="https://devcheck.app/devices/vale/v10e_464_lte">DevCheck ↗</a><h3 id="eprel">EU product information for the Lidl promotion</h3>
+<p>The QR code on the energy label for the Lidl promotion links to <strong>EPREL 2821498</strong>. The EU record lists VALE GmbH as the manufacturer of the V10E LTE-464 and gives 1 October 2026 as the EU market introduction date. This registration identifies the model, not an individual tablet.</p>
+<p>The sheet specifies a rated battery capacity of 5,000 mAh, a 10 W USB-C charger requirement, IP42 and repairability class D (2.36). Battery capacity is a manufacturer declaration. It could not be read via ADB on the tested unit.</p>
+<a href="https://www.lidl.de/assets/gcp60ddefe8a83b4008b6603f6f970eb818.png">Lidl energy label ↗</a>
+<a href="https://eprel.ec.europa.eu/qr/2821498">EPREL 2821498 ↗</a>
+<a href="https://eprel.ec.europa.eu/fiches/smartphonestablets20231669/Fiche_2821498_EN.pdf">EU product sheet (PDF) ↗</a>
+</section>
 <section id="firmware">
 <h2><small>03</small>Firmware register</h2>
 <p>One observed build · Android 16 / API 36 · security patch declared 2026-09-05 · kernel 5.15.189-android13-8-g2bcd7181d51a-dirty. The patch date follows the August build date. The patch contents have not been independently verified.</p>
 <p>No verified full image, package checksum or recovery procedure for this build as of 22 December 2026. A delta update may require a particular source build.</p>
 <pre>V10E_LTE_464_V001_20260827-1421
 VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys</pre>
+<h3 id="recovery">Is there an official recovery procedure?</h3>
+<p><strong>VALE customer support is the confirmed contact for V001.</strong> Field 23 of the <a href="#eprel">EU product sheet</a> points to the VALE homepage for repair instructions. It gives no flashing utility or reinstall package. A factory reinstallation service has not been publicly confirmed.</p>
+<p>The model can be specified in a support enquiry using EPREL 2821498, Unisoc T610 and <code>V10E_LTE_464_V001_20260827-1421</code>. The relevant questions are whether VALE supplies a signed package for this build or a recovery service for tablets that no longer boot.</p>
+<p>Field 19 lists five years of minimum availability for security, corrective and functionality updates. The EU scoring period starts when the model is last placed on the market. The purchase date alone cannot establish an end date. This does not promise five major Android upgrades or a downloadable factory image.</p>
+<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02023R1669-20260510#page=25">EU scoring rules, p. 25 ↗</a>
 <a href="https://www.vale.de/service">VALE Support ↗</a><a href="#stock-check">Check device code and target build ↓</a></section>
 <section id="oem">
 <h2><small>04</small>Who built it?</h2>
@@ -99,6 +110,8 @@ VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys<
 <a href="https://patentimages.storage.googleapis.com/2d/7a/de/454b2c4251279a/CN215363754U.pdf">CN215363754U ↗</a>
 <a href="https://patentimages.storage.googleapis.com/6f/1c/e0/cb9b6e8e7d7319/CN119095088B.pdf">CN119095088B ↗</a>
 <a href="https://patents.google.com/patent/CN215363754U/en">English assignee record ↗</a>
+<p>In a statement dated 25 April 2024, update provider Carota pairs the Chinese company name with Shenzhen Incar Technology Co., Ltd. The partnership described covers incremental updates for watches and fitness bands. It establishes neither Carota involvement in the V10E nor a VALE firmware download.</p>
+<a href="https://carota.ai/articles/190">Carota on Incar (Chinese) ↗</a>
 <h3 id="incar">Incar and Adups · Model comparison</h3>
 <p><strong>22 Dec 2026 · No verified twin or recovery image for V001.</strong> The three models below share an Incar signing record. All three linked Geekbench samples report ums9230_6h10. The VALE T610 reports ums512_1h10. Benchmark records identify samples, not every regional revision.</p>
 <p><a href="https://otachecker.com/cert/dd15c3d6c6be43c52327380170673857b3a1697ee9bac15c34c9b1974de833f1">Incar certificate index</a> · Indexed incremental packages, each requiring its own starting build. The model links lead to hardware records. The version links lead to package references.</p>
