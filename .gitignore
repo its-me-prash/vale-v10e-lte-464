@@ -1,0 +1,8 @@
+*.zip
+*.apk
+*.img
+*.pac
+*.log
+*.json
+*.env
+vale-tools/

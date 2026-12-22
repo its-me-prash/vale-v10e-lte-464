@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VALE V10E LTE-464 · Gerätehandbuch</title><link rel="stylesheet" href="style.css"></head>
+<body><header><nav><strong>V10E / GERÄTEHANDBUCH</strong><a href="index.html">English</a><a href="https://github.com/its-me-prash/vale-v10e-lte-464">GitHub</a><a href="https://github.com/its-me-prash/vale-v10e-lte-464/discussions">Discussions</a></nav>
+<h1>VALE V10E LTE-464</h1><b>UNISOC T610 &nbsp; / &nbsp; 4 + 64 GB &nbsp; / &nbsp; V001</b><p>Unabhängige Dokumentation zum Lidl-Tablet. Die Messwerte stammen von einem Gerät mit Android 16.</p></header>
+<main><aside><a href="#start"><small>01</small>Modell erkennen</a>
+<a href="#hardware"><small>02</small>Hardware</a>
+<a href="#firmware"><small>03</small>Firmware-Verzeichnis</a>
+<a href="#oem"><small>04</small>Wer baut das Tablet?</a>
+<a href="#ota"><small>05</small>Update-Dienst</a>
+<a href="#esim"><small>06</small>LTE und eSIM</a>
+<a href="#boot"><small>07</small>Bootloader und Partitionen</a>
+<a href="#rom"><small>08</small>Custom-ROM-Machbarkeit</a>
+<a href="#help"><small>09</small>Fehlersuche</a>
+<a href="#roadmap"><small>10</small>Offene Aufgaben</a></aside><article>
+<section id="start">
+<h2><small>01</small>Modell erkennen</h2>
+<p>Öffne Einstellungen → Über das Tablet → Build-Nummer. Das getestete Lidl-Gerät zeigt V10E_LTE_464_V001_20260827. Falls dein Wert abweicht, halte ihn vor dem Vergleich fest.</p>
+<p>Auch ältere T606-Tablets heissen V10E. Das V10A ist ein eigenes Modell. Vergleiche Prozessor, Produktcode und Build, bevor du Hinweise anderer Besitzer übernimmst.</p>
+
+<a href="https://www.vale.de/downloads">VALE ↗</a></section>
+<section id="hardware">
+<h2><small>02</small>Hardware</h2>
+<p>Messung an einem Gerät am 22. Dezember 2026. Android meldet Spreadtrum T610, Plattform ums512 und Board ums512_1h10. Sechs Kerne melden 0xd05, zwei melden 0xd0a. Beide Gruppen erlauben 1,82 GHz. Diese konfigurierte Obergrenze liegt über den 1,6 GHz auf der Verpackung.</p>
+<p>MemTotal beträgt 3 831 000 kB (3,65 GiB für Linux sichtbar), passend zu 4 GB physischem RAM. Shared Memory verdoppelt den physischen RAM nicht. Das Datenvolume meldet 51G. Display 800 × 1280, Mali-Treiber. GPU-Modell, Akkukapazität und Widevine-Stufe bleiben offen.</p>
+
+<a href="https://devcheck.app/devices/vale/v10e_464_lte">DevCheck ↗</a></section>
+<section id="firmware">
+<h2><small>03</small>Firmware-Verzeichnis</h2>
+<p>Ein erfasster Build · Android 16 / API 36 · deklarierter Sicherheitspatch 05.09.2026 · Kernel 5.15.189-android13-8-g2bcd7181d51a-dirty. Das Patchdatum liegt nach dem Build im August. Die Patches wurden nicht einzeln geprüft.</p>
+<p>Stand 22. Dezember 2026 fehlen ein verifiziertes Vollabbild, eine Paketprüfsumme und ein bestätigter Wiederherstellungsweg. Ein Delta-Update kann eine bestimmte Ausgangsversion voraussetzen. Melde Updates mit Ausgangs- und Zielversion, offizieller URL und SHA-256, falls verfügbar.</p>
+<pre>V10E_LTE_464_V001_20260827-1421
+VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys</pre>
+<a href="https://www.vale.de/service">VALE Support ↗</a></section>
+<section id="oem">
+<h2><small>04</small>Wer baut das Tablet?</h2>
+<p>Android nennt VALE als Hersteller. FOTA-Konfiguration und Zertifikate sprechen für Incar in Shenzhen als Softwareintegrator. Das OTA-Zertifikat verwendet die Domain incartech.cn. Update-App und Produktionstest-App teilen ein separates Incar-Zertifikat.</p>
+<p>Die Endmontage bleibt ungeklärt. Der NST-Prüfbericht betrifft das V10A-4128. Der RG Rotate nutzt dieselbe Boardkennung mit einem T618. Die Kennung allein belegt keine Hardwarekompatibilität.</p>
+
+<a href="https://www.ctnt-cert.com/uploads/allimg/20250811/1-250Q114413D03.pdf">NST · V10A ↗</a>
+<a href="https://github.com/beebono/rg-rotate-linux">RG Rotate ↗</a>
+<a href="https://discovery.patsnap.com/company/shenzhen-incar-technology/">PatSnap ↗</a></section>
+<section id="ota">
+<h2><small>05</small>Update-Dienst</h2>
+<p>com.incar.update 5.30 (216) enthält Verweise auf fota5p.adups.cn und fota5p.adups.com. Das spricht für Adups-Technik. Es wurde kein Netzwerkverkehr untersucht. LocalSdUpdate.zip erscheint in der App. Die akzeptierten Paketformate sind offen.</p>
+<p>Der SHA-256-Wert unten kennzeichnet das öffentliche OTA-Zertifikat. Er reicht allein nicht aus, um einen Firmware-Download zu prüfen.</p>
+<pre>ro.fota.oem = incartech_Sprd_16.0
+SHA-256 · OTA certificate
+DD15C3D6C6BE43C52327380170673857B3A1697EE9BAC15C34C9B1974DE833F1</pre>
+<a href="https://otachecker.com/cert/dd15c3d6c6be43c52327380170673857b3a1697ee9bac15c34c9b1974de833f1">OTAChecker ↗</a></section>
+<section id="esim">
+<h2><small>06</small>LTE und eSIM</h2>
+<p>Physische SIM · Ein Schacht ist vorhanden. Android meldet ein 4G-Modem und DSDS. Ein zweiter physischer Steckplatz und LTE im Netz sind ungeprüft.</p>
+<p>Native eSIM · Android meldet für android.hardware.telephony.euicc unter V001 false. Eine native Profilverwaltung ist nicht bestätigt.</p>
+<p>Herausnehmbare eSIM · OMAPI UICC meldet true. eSIM.me bleibt ungetestet. Prüfe vor dem Kauf den konkreten Steckplatz beim Anbieter. Melde Adapter, Build, Steckplatz und Ergebnis ohne Teilnehmerdaten.</p>
+
+<a href="https://esim.me/compatible_devices">eSIM.me ↗</a>
+<a href="https://developer.android.com/reference/android/content/pm/PackageManager">Android API ↗</a></section>
+<section id="boot">
+<h2><small>07</small>Bootloader und Partitionen</h2>
+<p>Gesperrt · flash.locked=1, vbmeta=locked, Verified Boot green, verity enforcing. Die Eigenschaft zur Entsperrbarkeit blieb leer. Eine offizielle Entsperrmöglichkeit ist ungeklärt.</p>
+<p>Virtual A/B, aktiver Slot _a, dynamische Partitionen und super bestätigt. Unter anderem liegen boot, init_boot, vendor_boot, dtb, dtbo, vbmeta und l_modem paarweise vor. Geprüft wurden nur Partitionsnamen.</p>
+
+</section>
+<section id="rom">
+<h2><small>08</small>Custom-ROM-Machbarkeit</h2>
+<p>ARM64 und Treble machen eine GSI für die Forschung interessant. Keine GSI wurde getestet. Uns fehlen ein verifizierter LineageOS-Build, passende Kernelquellen und ein Device Tree für dieses Modell.</p>
+<p>Bleib beim Originalsystem, solange Wiederherstellung und offizielle Entsperrbarkeit ungeklärt sind. Andere Images könnten LTE, WLAN, Bluetooth, Audio, Kameras, Touch oder Streaming-DRM beeinträchtigen.</p>
+
+<a href="https://source.android.com/docs/core/tests/vts/gsi">AOSP · GSI ↗</a></section>
+<section id="help">
+<h2><small>09</small>Fehlersuche</h2>
+<p>Wenn du USB-Debugging bereits nutzt, verbinde ein Tablet mit einem Datenkabel. Führe adb -d get-state aus. Bei unauthorized prüfe den Dialog am Tablet und erlaube nur vertrauenswürdige Rechner. Trenne weitere Geräte. Prüfe unter Windows die ADB-Schnittstelle im Geräte-Manager.</p>
+<p>Das optionale PowerShell-Skript liest ausgewählte technische Werte. Prüfe die Ausgabe vor der Weitergabe. Es erstellt kein Backup. Veröffentliche keine vollständigen Logs oder Screenshots mit Kennungen.</p>
+<pre>adb -d get-state
+adb -d shell getprop ro.product.device
+adb -d shell getprop ro.soc.model</pre>
+<a href="https://developer.android.com/tools/releases/platform-tools">Platform Tools ↗</a>
+<a href="https://github.com/its-me-prash/vale-v10e-lte-464/blob/main/scripts/Inventory.ps1">PowerShell ↗</a></section>
+<section id="roadmap">
+<h2><small>10</small>Offene Aufgaben</h2>
+<p>Zuerst ein zweites T610-Gerät vergleichen. Danach eine offizielle Wiederherstellungsquelle dokumentieren und den Fertiger anhand modellspezifischer Belege prüfen. Adaptertests pro Steckplatz und Build sammeln. Nutze Issues für Befunde und Discussions für Fragen.</p>
+
+<a href="https://github.com/its-me-prash/vale-v10e-lte-464/issues/new/choose">Issues ↗</a>
+<a href="https://github.com/its-me-prash/vale-v10e-lte-464/discussions">Discussions ↗</a></section>
+</article></main><footer><a href="#start">Zum Anfang</a> Unabhängiges Community-Projekt · 2026-12-22</footer></body></html>
