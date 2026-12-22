@@ -12,21 +12,22 @@
 </p>
 <p align="center"><sub>Händlerabbildungen · <a href="https://www.lidl.de/p/vale-tablet-10-lte/p11111569">Lidl Deutschland</a> · Filialaktion vom 21.12.2026 · 79,99 €</sub></p>
 
-> [!IMPORTANT]
-> **Welches V10E hast du?** Prüfe **Einstellungen → Über das Tablet → Build-Nummer**. Unser Gerät mit Android 16 meldet `V10E_LTE_464_V001_20260827`. Auch ältere T606-Tablets heissen V10E. Anhand der Fotos allein lässt sich die Hardware nicht bestimmen. [Modell bestimmen](https://its-me-prash.github.io/vale-v10e-lte-464/de.html#start)
+Unser Testgerät stammt aus der [Lidl-Filialaktion vom 21. Dezember 2026](https://www.lidl.de/p/vale-tablet-10-lte/p11111569) für **79,99 €**.
 
-## Produktvergleich
+> [!NOTE]
+> Unter der Bezeichnung V10E LTE-464 gibt es mehrere Hardwareversionen. Diese Dokumentation gilt für die Variante mit Unisoc T610 und Android 16. [Modell prüfen](https://its-me-prash.github.io/vale-v10e-lte-464/de.html#start)
 
-| Merkmal | [Lidl · Filialaktion](https://www.lidl.de/p/vale-tablet-10-lte/p11111569) | Unser Testgerät · ADB-Messung |
-| --- | --- | --- |
-| System | Android 16 | Android 16 · API 36 |
-| Prozessor | Unisoc T610 · bis 1,6 GHz | Unisoc T610 · 8 Kerne bis 1,82 GHz |
-| Display | 10,1″ · 1280 × 800 | 800 × 1280 · Hochformat |
-| RAM | 4 GB + 4 GB Shared | 3,65 GiB für Linux sichtbar |
-| Speicher | 64 GB · microSD | `/data` · 51G |
-| Mobilfunk | LTE · 1 × SIM | 4G-Modem, DSDS konfiguriert, Schachtzahl offen |
+## Technische Daten
 
-Im Lidl-Angebot steht im Beschreibungstext V10A LTE-464. Das Energielabel bei Lidl und die Modellangabe unseres Tablets zeigen V10E LTE-464.
+| Merkmal | VALE V10E LTE-464 |
+| --- | --- |
+| System | Android 16 · API 36 |
+| Prozessor | Unisoc T610 · 8 Kerne |
+| Display | 10,1″ IPS · 1280 × 800 |
+| RAM | 4 GB physisch + 4 GB geteilter Speicher |
+| Speicher | 64 GB · microSD |
+| Mobilfunk | 4G LTE · SIM-Schacht |
+| Firmware | `V10E_LTE_464_V001_20260827` |
 
 ## Was funktioniert unter V001?
 
