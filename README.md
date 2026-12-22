@@ -12,7 +12,7 @@
 </p>
 <p align="center"><sub>Retail photos · <a href="https://www.lidl.de/p/vale-tablet-10-lte/p11111569">Lidl Germany</a> · In-store offer · 21 Dec 2026 · €79.99</sub></p>
 
-We bought the tablet documented here during [Lidl's in-store promotion on 21 December 2026](https://www.lidl.de/p/vale-tablet-10-lte/p11111569) for **€79.99**.
+The tablet covered here was sold during [Lidl's in-store promotion on 21 December 2026](https://www.lidl.de/p/vale-tablet-10-lte/p11111569) for **€79.99**.
 
 > [!NOTE]
 > Several hardware versions share the V10E LTE-464 name. This guide covers the Unisoc T610 version running Android 16. [Identify your model](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#start)
@@ -31,7 +31,7 @@ We bought the tablet documented here during [Lidl's in-store promotion on 21 Dec
 
 ## What works on V001?
 
-| Topic | Finding on one device |
+| Topic | Findings for V001 |
 | --- | --- |
 | [Hardware](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#hardware) | `V10E_464_LTE` · `ums512_1h10` |
 | [LTE and eSIM](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#esim) | No native eSIM reported. OMAPI UICC present. Adapters untested. |
@@ -41,13 +41,13 @@ We bought the tablet documented here during [Lidl's in-store promotion on 21 Dec
 
 ### Research and support
 
-[Manufacturer](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#oem) · [Incar and Adups comparison](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#incar) · [OTA service](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#ota) · [Troubleshooting](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#help) · [Roadmap](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#roadmap)
+[Manufacturer](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#oem) · [Incar and Adups comparison](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#incar) · [OTA service](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#ota) · [Troubleshooting](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#help) · [Sources and privacy](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#roadmap)
 
 ## Contribute
 
 > Never publish IMEI, EID, ICCID, IMSI, serial numbers, Android ID, MAC addresses, phone numbers or eSIM codes. Do not upload raw logs, device labels, QR codes or full inventories. Share only the model, build and relevant finding. Check images and metadata before sharing.
 
-First, compare a second T610 unit. Next, document an official recovery source and verify the assembly plant from model-specific evidence. Collect adapter tests by slot and build. Use Issues for evidence and Discussions for questions.
+The [forum](https://github.com/its-me-prash/vale-v10e-lte-464/discussions) is open for questions about hardware, mobile service and updates. The issue forms accept corrections with supporting sources.
 
 [PowerShell](scripts/Inventory.ps1) · [Contribution guide](CONTRIBUTING.md) · [Issues](https://github.com/its-me-prash/vale-v10e-lte-464/issues/new/choose)
 
