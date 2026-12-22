@@ -91,10 +91,18 @@
 VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys</pre>
 <h3 id="recovery">Gibt es einen offiziellen Wiederherstellungsweg?</h3>
 <p><strong>Für V001 ist der VALE-Kundendienst die bestätigte Anlaufstelle.</strong> Das <a href="#eprel">EU-Datenblatt</a> verweist in Feld 23 für Reparaturanleitungen auf die VALE-Startseite. Es nennt weder ein Flashprogramm noch einen Download zur Neuinstallation. Ob VALE das Gerät im Service neu bespielen kann, ist öffentlich nicht bestätigt.</p>
-<p>Eine Anfrage zu diesem Modell lässt sich mit EPREL 2821498, Unisoc T610 und <code>V10E_LTE_464_V001_20260827-1421</code> eingrenzen. Entscheidend ist, ob VALE ein signiertes Paket für genau diese Version oder einen Service für nicht mehr startende Geräte anbietet.</p>
+
 <p>Feld 19 nennt fünf Jahre Mindestverfügbarkeit für Sicherheits-, Korrektur- und Funktionsupdates. Die EU-Bewertung zählt ab dem Ende des Inverkehrbringens des Modells. Aus dem Kaufdatum lässt sich kein Enddatum ableiten. Die Angabe verspricht weder fünf Android-Versionssprünge noch ein frei verfügbares Werksabbild.</p>
 <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02023R1669-20260510#page=25">EU-Bewertung, S. 25 ↗</a>
-<a href="https://www.vale.de/service">VALE Support ↗</a><a href="#stock-check">Gerätecode und Zielversion prüfen ↓</a></section>
+<a href="https://www.vale.de/service">VALE Support ↗</a><a href="#stock-check">Gerätecode und Zielversion prüfen ↓</a>
+<h3 id="repair-information">Reparaturunterlagen für Fachbetriebe</h3>
+<p>Für die Zuordnung beim Service sind zwei Angaben relevant. EPREL 2821498 bezeichnet das Tabletmodell. Die installierte Version ist <code>V10E_LTE_464_V001_20260827-1421</code>. Das EU-Datenblatt nennt keine Build-Nummer. Eine Zuordnung allein über EPREL reicht deshalb für die Auswahl einer Firmware nicht aus.</p>
+<p>Anhang II Teil D der EU-Verordnung 2023/1670 behandelt den Zugang von Fachbetrieben zu Reparaturinformationen für Tablets. Für die erfassten Reparaturen gehören dazu Anleitungen zu Software und Firmware, einschliesslich Reset-Software. Der Zugang kann eine Registrierung voraussetzen. Daraus lässt sich kein öffentlicher Download eines bestimmten Werksabbilds ableiten.</p>
+<p>Auf den öffentlichen Service- und Downloadseiten von VALE ist kein eigener Zugang für dieses Modell ausgewiesen. Der <a href="https://www.vale.de/service">VALE-Kundendienst</a> ist die Anlaufstelle für die Frage, welche Werkstatt eine signierte Neuinstallation für V001 anbietet und wie Fachbetriebe die zugehörigen Unterlagen erhalten.</p>
+<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02023R1670-20250620#page=39">EU-Verordnung 2023/1670, S. 39–40 (Englisch) ↗</a>
+<h3 id="reset-and-reinstall">Was ein Werksreset leistet</h3>
+<p>Ein <a href="https://support.google.com/android/answer/6088915?hl=de">Werksreset</a> löscht Nutzerdaten. Er stellt keine bestimmte frühere Firmwareversion wieder her. Ein lokales Update benötigt ein passendes Paket. Auch bei der Übertragung über ADB prüft die <a href="https://source.android.com/docs/core/ota/sign_builds">Android-Recovery die Signatur</a>. Für das V10E ist kein offiziell dokumentierter ADB-Wiederherstellungsweg bestätigt.</p>
+</section>
 <section id="oem">
 <h2><small>04</small>Wer baut das Tablet?</h2>
 <p>Android nennt VALE als Hersteller. FOTA-Konfiguration und Zertifikate sprechen für Incar in Shenzhen als Softwareintegrator. Das OTA-Zertifikat verwendet die Domain incartech.cn. Update-App und Produktionstest-App teilen ein separates Incar-Zertifikat.</p>
@@ -112,6 +120,7 @@ VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys<
 <a href="https://patents.google.com/patent/CN215363754U/en">Englischer Namenseintrag ↗</a>
 <p>Der Update-Anbieter Carota nennt in einer Mitteilung vom 25. April 2024 den chinesischen und den englischen Firmennamen gemeinsam. Die beschriebene Zusammenarbeit betrifft Delta-Updates für Uhren und Fitnessarmbänder. Sie belegt weder eine Beteiligung von Carota am V10E noch einen Firmware-Download für VALE.</p>
 <a href="https://carota.ai/articles/190">Carota über Incar (Chinesisch) ↗</a>
+<p>Carota nennt in einem <a href="https://carota.ai/articles/107?_locale=zh-Hans">separaten Bericht</a> auch Tablets als Einsatzgebiet. Die <a href="https://www.carota.ai/solution/aiot?_locale=zh-Hans">Plattformbeschreibung</a> führt eine Rückkehr zur vorherigen Version bei fehlgeschlagenen Updates auf. Keine der beiden Quellen nennt das V10E. Ein automatischer Rückfall bei einem Fehler wäre zudem keine frei wählbare Neuinstallation von V001.</p>
 <h3 id="incar">Incar und Adups · Modellvergleich</h3>
 <p><strong>22.12.2026 · Kein verifizierter Zwilling und kein Wiederherstellungsabbild für V001 gefunden.</strong> Die drei Modelle unten teilen einen Incar-Signaturnachweis. Alle drei verlinkten Geekbench-Messungen melden ums9230_6h10. Das V10E meldet ums512_1h10. Die Messungen gelten für einzelne Geräte. Regionale Revisionen können abweichen.</p>
 <p><a href="https://otachecker.com/cert/dd15c3d6c6be43c52327380170673857b3a1697ee9bac15c34c9b1974de833f1">Incar-Zertifikatsindex</a> · Erfasste Delta-Pakete mit jeweils eigener Ausgangsversion. Der Modellname führt zum Hardwarebeleg, die Version zum Paketeintrag.</p>

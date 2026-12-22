@@ -91,10 +91,18 @@
 VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys</pre>
 <h3 id="recovery">Is there an official recovery procedure?</h3>
 <p><strong>VALE customer support is the confirmed contact for V001.</strong> Field 23 of the <a href="#eprel">EU product sheet</a> points to the VALE homepage for repair instructions. It gives no flashing utility or reinstall package. A factory reinstallation service has not been publicly confirmed.</p>
-<p>The model can be specified in a support enquiry using EPREL 2821498, Unisoc T610 and <code>V10E_LTE_464_V001_20260827-1421</code>. The relevant questions are whether VALE supplies a signed package for this build or a recovery service for tablets that no longer boot.</p>
+
 <p>Field 19 lists five years of minimum availability for security, corrective and functionality updates. The EU scoring period starts when the model is last placed on the market. The purchase date alone cannot establish an end date. This does not promise five major Android upgrades or a downloadable factory image.</p>
 <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02023R1669-20260510#page=25">EU scoring rules, p. 25 ↗</a>
-<a href="https://www.vale.de/service">VALE Support ↗</a><a href="#stock-check">Check device code and target build ↓</a></section>
+<a href="https://www.vale.de/service">VALE Support ↗</a><a href="#stock-check">Check device code and target build ↓</a>
+<h3 id="repair-information">Repair information for professionals</h3>
+<p>Two references matter for a service enquiry. EPREL 2821498 identifies the tablet model. The installed version is <code>V10E_LTE_464_V001_20260827-1421</code>. The EU product sheet gives no build number, so the registration alone cannot identify a compatible firmware package.</p>
+<p>Annex II, part D of EU Regulation 2023/1670 covers professional access to repair information for slate tablets. For covered repairs this includes instructions for software and firmware, including reset software. Access may require registration. This provision does not establish that a particular factory image is publicly available.</p>
+<p>The public VALE service and download pages do not identify a dedicated portal for this model. <a href="https://www.vale.de/service">VALE support</a> is the contact for enquiries about workshops that can reinstall a signed V001 image and access to the associated repair instructions.</p>
+<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02023R1670-20250620#page=39">EU Regulation 2023/1670, pp. 39–40 ↗</a>
+<h3 id="reset-and-reinstall">What a factory reset does</h3>
+<p>A <a href="https://support.google.com/android/answer/6088915?hl=en">factory reset</a> erases user data. It does not restore a specific earlier firmware version. A local update requires a compatible package. <a href="https://source.android.com/docs/core/ota/sign_builds">Android recovery checks the signature</a> even when a package is transferred via ADB. No official ADB recovery procedure has been verified for the V10E.</p>
+</section>
 <section id="oem">
 <h2><small>04</small>Who built it?</h2>
 <p>Android names VALE as manufacturer. The FOTA configuration and certificates point to Incar in Shenzhen for software integration. The OTA certificate uses the domain incartech.cn. The update app and factory test app share a separate Incar certificate.</p>
@@ -112,6 +120,7 @@ VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys<
 <a href="https://patents.google.com/patent/CN215363754U/en">English assignee record ↗</a>
 <p>In a statement dated 25 April 2024, update provider Carota pairs the Chinese company name with Shenzhen Incar Technology Co., Ltd. The partnership described covers incremental updates for watches and fitness bands. It establishes neither Carota involvement in the V10E nor a VALE firmware download.</p>
 <a href="https://carota.ai/articles/190">Carota on Incar (Chinese) ↗</a>
+<p>A <a href="https://carota.ai/articles/107?_locale=zh-Hans">separate Carota report</a> lists tablets among its supported device categories. The <a href="https://www.carota.ai/solution/aiot?_locale=zh-Hans">platform overview</a> describes rollback after an unsuccessful update. Neither source identifies the V10E. Automatic rollback on failure would not provide an on-demand reinstall of V001.</p>
 <h3 id="incar">Incar and Adups · Model comparison</h3>
 <p><strong>22 Dec 2026 · No verified twin or recovery image for V001.</strong> The three models below share an Incar signing record. All three linked Geekbench samples report ums9230_6h10. The VALE T610 reports ums512_1h10. Benchmark records identify samples, not every regional revision.</p>
 <p><a href="https://otachecker.com/cert/dd15c3d6c6be43c52327380170673857b3a1697ee9bac15c34c9b1974de833f1">Incar certificate index</a> · Indexed incremental packages, each requiring its own starting build. The model links lead to hardware records. The version links lead to package references.</p>
