@@ -177,7 +177,17 @@ DD15C3D6C6BE43C52327380170673857B3A1697EE9BAC15C34C9B1974DE833F1</pre>
 <a href="https://developer.android.com/reference/android/content/pm/PackageManager">Android API ↗</a></section>
 <section id="boot">
 <h2><small>07</small>Bootloader und Partitionen</h2>
-<p>Gesperrt · flash.locked=1, vbmeta=locked, Verified Boot green, verity enforcing. Die Eigenschaft zur Entsperrbarkeit blieb leer. Eine offizielle Entsperrmöglichkeit ist ungeklärt.</p>
+<p><strong>Der Bootloader blieb trotz aktivierter OEM-Entsperrung gesperrt.</strong> VALE V10E LTE-464 · Unisoc T610 · Android 16 · <code>V10E_LTE_464_V001_20260827</code>.</p>
+<p>Fastboot antwortete mit Version 1.0 und meldete Slot A. Das Testgerät gab folgende Antworten zurück.</p>
+<ul>
+<li><code>fastboot flashing get_unlock_ability</code> → <samp>Not implement.</samp></li>
+<li><code>fastboot flashing unlock</code> → <samp>unknown cmd.</samp></li>
+<li><code>fastboot oem unlock</code> → <samp>Unlock bootloader fail.</samp></li>
+</ul>
+<p>Es erschien keine Bestätigungsabfrage. Ein Werksreset blieb aus. Nach dem Neustart war die OEM-Entsperrung weiterhin aktiviert. Android meldete <code>ro.boot.flash.locked=1</code>, <code>ro.boot.vbmeta.device_state=locked</code> und <code>ro.boot.verifiedbootstate=green</code>. Verity: <code>enforcing</code>.</p>
+<h3 id="unlock-token">Ist ein Incar-Token erforderlich?</h3>
+<p>Die Antworten nennen keinen Grund für die Ablehnung des OEM-Befehls. Die Abfrage der Freigabe lieferte weder 0 noch 1. Der <a href="https://source.android.com/docs/core/architecture/bootloader/locking_unlocking">Android-Standardablauf</a> unterscheidet zwischen der Freigabe in Android und der eigentlichen Entsperrung. Eine <a href="https://www.hovatek.com/forum/thread-44722.html">Diskussion zum Nokia T20</a> betrifft denselben Prozessor unter Android 11 und belegt kein Verfahren für VALE.</p>
+<p>Für diesen Build ist weder eine Tokenpflicht noch Incar als Aussteller belegt. Die <a href="https://www.vale.de/downloads">VALE-Downloads</a> nennen kein Entsperrverfahren. Offen bleibt, ob <a href="https://www.vale.de/service">VALE</a> eine Freigabe für Endkunden anbietet, wer sie gegebenenfalls erteilt und wie sich die signierte Originalfirmware wiederherstellen lässt.</p>
 <p>Virtual A/B, aktiver Slot _a, dynamische Partitionen und super bestätigt. Unter anderem liegen boot, init_boot, vendor_boot, dtb, dtbo, vbmeta und l_modem paarweise vor. Die Prüfung umfasste Namen und Zugriffsrechte.</p>
 
 <h3 id="adb-backup">Kann ADB die Originalfirmware sichern?</h3>

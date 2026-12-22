@@ -177,7 +177,17 @@ DD15C3D6C6BE43C52327380170673857B3A1697EE9BAC15C34C9B1974DE833F1</pre>
 <a href="https://developer.android.com/reference/android/content/pm/PackageManager">Android API ↗</a></section>
 <section id="boot">
 <h2><small>07</small>Bootloader and partitions</h2>
-<p>Locked · flash.locked=1, vbmeta=locked, Verified Boot green, verity enforcing. The unlock-support property was empty. Official unlock support remains unknown.</p>
+<p><strong>The bootloader remained locked with OEM unlocking enabled.</strong> VALE V10E LTE-464 · Unisoc T610 · Android 16 · <code>V10E_LTE_464_V001_20260827</code>.</p>
+<p>Fastboot reported version 1.0 and slot A. The test unit returned the following responses.</p>
+<ul>
+<li><code>fastboot flashing get_unlock_ability</code> → <samp>Not implement.</samp></li>
+<li><code>fastboot flashing unlock</code> → <samp>unknown cmd.</samp></li>
+<li><code>fastboot oem unlock</code> → <samp>Unlock bootloader fail.</samp></li>
+</ul>
+<p>No confirmation prompt appeared and no factory reset occurred. OEM unlocking remained enabled after reboot. Android reported <code>ro.boot.flash.locked=1</code>, <code>ro.boot.vbmeta.device_state=locked</code> and <code>ro.boot.verifiedbootstate=green</code>. Verity: <code>enforcing</code>.</p>
+<h3 id="unlock-token">Is an Incar token required?</h3>
+<p>The OEM command returned no reason for the failure. The ability query returned neither 0 nor 1. The <a href="https://source.android.com/docs/core/architecture/bootloader/locking_unlocking">Android specification</a> distinguishes permission to unlock from the unlock itself. A <a href="https://www.hovatek.com/forum/thread-44722.html">Nokia T20 discussion</a> covers the same processor running Android 11 and establishes no procedure for VALE.</p>
+<p>Neither a token requirement nor the role of Incar as an issuer is confirmed for this build. The <a href="https://www.vale.de/downloads">VALE downloads</a> list no unlock procedure. Open questions for <a href="https://www.vale.de/service">VALE support</a> include whether owner unlocking is available, who authorises it and how to restore signed stock firmware.</p>
 <p>Virtual A/B, active slot _a, dynamic partitions and super confirmed. Paired names include boot, init_boot, vendor_boot, dtb, dtbo, vbmeta and l_modem. The checks covered names and permissions.</p>
 
 <h3 id="adb-backup">Can ADB back up the stock firmware?</h3>
