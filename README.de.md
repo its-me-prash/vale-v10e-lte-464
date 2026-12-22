@@ -6,27 +6,27 @@
 <p align="center"><strong>Unabhängiges Geräte-Wiki &nbsp; · &nbsp; Unisoc T610 &nbsp; · &nbsp; Android 16 &nbsp; · &nbsp; 4G LTE</strong></p>
 
 <p align="center">
-  <a href="https://www.lidl.de/p/vale-10-1-zoll-25-6-cm-tablet-v10e-lte-464/p100397333"><img width="36%" src="https://www.lidl.de/assets/gcp4919c1938e424432b3b14dc2a289f997.jpg" alt="V10E mit Berglandschaft"></a>
-  <a href="https://www.lidl.de/p/vale-10-1-zoll-25-6-cm-tablet-v10e-lte-464/p100397333"><img width="29%" src="https://www.lidl.de/assets/gcp63f3e80f9d624223820740e7d1b0798d.jpg" alt="Zweite Ansicht des V10E-Displays"></a>
-  <a href="https://www.lidl.de/p/vale-10-1-zoll-25-6-cm-tablet-v10e-lte-464/p100397333"><img width="29%" src="https://www.lidl.de/assets/gcp344e99e59f0f426cbe41a43986939ac8.jpg" alt="Dunkelgraue Rückseite mit Kamera"></a>
+  <a href="https://www.lidl.de/p/vale-tablet-10-lte/p11111569"><img width="36%" src="https://www.lidl.de/assets/gcpd62758a6670b439fa59755ad7c59af11.png" alt="VALE V10E mit Vorder- und Rückseite"></a>
+  <a href="https://www.lidl.de/p/vale-tablet-10-lte/p11111569"><img width="29%" src="https://www.lidl.de/assets/gcp1224b6bf0ead419d90c670d829b6dbab.png" alt="Display mit VALE-Schriftzug"></a>
+  <a href="https://www.lidl.de/p/vale-tablet-10-lte/p11111569"><img width="29%" src="https://www.lidl.de/assets/gcp548249d9367745f2823a55f8702aca3f.png" alt="Gehäuse und Bildschirm im Vergleich"></a>
 </p>
-<p align="center"><sub>Händlerabbildungen · <a href="https://www.lidl.de/p/vale-10-1-zoll-25-6-cm-tablet-v10e-lte-464/p100397333">Lidl Deutschland · 100397333</a> · Angebot mit Android 13</sub></p>
+<p align="center"><sub>Händlerabbildungen · <a href="https://www.lidl.de/p/vale-tablet-10-lte/p11111569">Lidl Deutschland</a> · Filialaktion vom 21.12.2026 · 79,99 €</sub></p>
 
 > [!IMPORTANT]
 > **Welches V10E hast du?** Prüfe **Einstellungen → Über das Tablet → Build-Nummer**. Unser Gerät mit Android 16 meldet `V10E_LTE_464_V001_20260827`. Auch ältere T606-Tablets heissen V10E. Anhand der Fotos allein lässt sich die Hardware nicht bestimmen. [Modell bestimmen](https://its-me-prash.github.io/vale-v10e-lte-464/de.html#start)
 
 ## Produktvergleich
 
-| Merkmal | [Lidl · 100397333](https://www.lidl.de/p/vale-10-1-zoll-25-6-cm-tablet-v10e-lte-464/p100397333) | Unser Testgerät · ADB-Messung |
+| Merkmal | [Lidl · Filialaktion](https://www.lidl.de/p/vale-tablet-10-lte/p11111569) | Unser Testgerät · ADB-Messung |
 | --- | --- | --- |
-| System | Android 13 | Android 16 · API 36 |
-| Prozessor | ARM · 8 Kerne | Unisoc T610 · 8 Kerne bis 1,82 GHz |
+| System | Android 16 | Android 16 · API 36 |
+| Prozessor | Unisoc T610 · bis 1,6 GHz | Unisoc T610 · 8 Kerne bis 1,82 GHz |
 | Display | 10,1″ · 1280 × 800 | 800 × 1280 · Hochformat |
 | RAM | 4 GB + 4 GB Shared | 3,65 GiB für Linux sichtbar |
 | Speicher | 64 GB · microSD | `/data` · 51G |
 | Mobilfunk | LTE · 1 × SIM | 4G-Modem, DSDS konfiguriert, Schachtzahl offen |
 
-Lidl nennt für die abgebildete Version ausserdem Bluetooth 5.0, USB-C, eine 3,5-mm-Audiobuchse sowie 2 MP vorne und 5 MP hinten.
+Im Lidl-Angebot steht im Beschreibungstext V10A LTE-464. Das Energielabel bei Lidl und die Modellangabe unseres Tablets zeigen V10E LTE-464.
 
 ## Was funktioniert unter V001?
 
@@ -43,6 +43,8 @@ Lidl nennt für die abgebildete Version ausserdem Bluetooth 5.0, USB-C, eine 3,5
 [Hersteller](https://its-me-prash.github.io/vale-v10e-lte-464/de.html#oem) · [Incar und Adups im Vergleich](https://its-me-prash.github.io/vale-v10e-lte-464/de.html#incar) · [OTA-Dienst](https://its-me-prash.github.io/vale-v10e-lte-464/de.html#ota) · [Fehlersuche](https://its-me-prash.github.io/vale-v10e-lte-464/de.html#help) · [Roadmap](https://its-me-prash.github.io/vale-v10e-lte-464/de.html#roadmap)
 
 ## Mitmachen
+
+> Veröffentliche niemals IMEI, EID, ICCID, IMSI, Seriennummern, Android-ID, MAC-Adressen, Telefonnummern oder eSIM-Codes. Keine Rohlogs, Geräteetiketten, QR-Codes oder vollständigen Inventare hochladen. Teile nur Modell, Build und den relevanten Befund. Prüfe auch Bilder und Metadaten vor dem Teilen.
 
 Zuerst ein zweites T610-Gerät vergleichen. Danach eine offizielle Wiederherstellungsquelle dokumentieren und den Fertiger anhand modellspezifischer Belege prüfen. Adaptertests pro Steckplatz und Build sammeln. Nutze Issues für Befunde und Discussions für Fragen.
 

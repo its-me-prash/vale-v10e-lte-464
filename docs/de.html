@@ -1,22 +1,77 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VALE V10E LTE-464 · Gerätehandbuch</title><link rel="stylesheet" href="style.css"></head>
-<body><header><nav><strong>V10E / GERÄTEHANDBUCH</strong><a href="index.html">English</a><a href="https://github.com/its-me-prash/vale-v10e-lte-464">GitHub</a><a href="https://github.com/its-me-prash/vale-v10e-lte-464/discussions">Discussions</a></nav>
-<h1>VALE V10E LTE-464</h1><b>UNISOC T610 &nbsp; / &nbsp; 4 + 64 GB &nbsp; / &nbsp; V001</b><p>Unabhängige Dokumentation zum Lidl-Tablet. Die Messwerte stammen von einem Gerät mit Android 16.</p></header>
-<main><aside><a href="#start"><small>01</small>Modell erkennen</a>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VALE V10E LTE-464 · Gerätehandbuch</title>
+<meta name="description" content="Das Lidl-Tablet vom 21. Dezember 2026 mit Unisoc T610 und Android 16. Messwerte, Firmware, eSIM und Hilfe zur Modellbestimmung.">
+<link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="stylesheet" href="style.css">
+<script defer src="wiki.js"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='4' width='30' height='24' rx='4' fill='%23064ab5'/%3E%3Cpath d='M12 24h8' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body id="top">
+<a class="skip" href="#start">Zum Handbuch</a>
+<header><nav class="wrap" aria-label="Hauptnavigation">
+<a class="brand" href="#top"><svg width="30" height="24" viewBox="0 0 30 24" fill="none" aria-hidden="true"><rect x="1" y="2" width="28" height="20" rx="3" stroke="currentColor" stroke-width="2"/><path d="M12 18h6" stroke="currentColor" stroke-width="2"/></svg>V10E Wiki</a>
+<a class="community" href="https://github.com/its-me-prash/vale-v10e-lte-464/discussions">Forum</a>
+<a href="https://github.com/its-me-prash/vale-v10e-lte-464">GitHub ↗</a>
+<span class="lang"><a lang="de" href="de.html" aria-current="page">DE</a><a lang="en" href="index.html">EN</a></span>
+</nav></header>
+<main>
+<div class="hero wrap">
+<div class="heading">
+<p class="label">Lidl-Aktion vom 21. Dezember 2026</p>
+<h1>VALE V10E LTE-464</h1>
+<p>Unser Testgerät stammt aus dem Filialangebot für <strong>79,99&nbsp;€</strong>.</p>
+</div>
+<figure>
+<a class="photo" href="https://www.lidl.de/assets/gcpd62758a6670b439fa59755ad7c59af11.png"><img width="772" height="579" fetchpriority="high" src="https://www.lidl.de/assets/gcpd62758a6670b439fa59755ad7c59af11.png" alt="VALE V10E mit Vorder- und Rückseite"></a>
+<figcaption>
+<div class="thumbs" role="group" aria-label="Produktansichten">
+<a href="https://www.lidl.de/assets/gcpd62758a6670b439fa59755ad7c59af11.png" aria-label="VALE V10E mit Vorder- und Rückseite" aria-current="true"><img src="https://www.lidl.de/assets/gcpd62758a6670b439fa59755ad7c59af11.png" alt=""></a>
+<a href="https://www.lidl.de/assets/gcp1224b6bf0ead419d90c670d829b6dbab.png" aria-label="Display mit VALE-Schriftzug"><img src="https://www.lidl.de/assets/gcp1224b6bf0ead419d90c670d829b6dbab.png" alt=""></a>
+<a href="https://www.lidl.de/assets/gcp548249d9367745f2823a55f8702aca3f.png" aria-label="Gehäuse und Bildschirm im Vergleich"><img src="https://www.lidl.de/assets/gcp548249d9367745f2823a55f8702aca3f.png" alt=""></a>
+</div>
+<a href="https://www.lidl.de/p/vale-tablet-10-lte/p11111569">Fotos von Lidl ↗</a>
+</figcaption>
+</figure>
+<div class="facts">
+<dl>
+<div><dt>Prozessor</dt><dd>Unisoc T610 · 8 Kerne</dd></div>
+<div><dt>Display</dt><dd>10,1″ · 1280 × 800</dd></div>
+<div><dt>Speicher</dt><dd>4 GB RAM · 64 GB</dd></div>
+<div><dt>Mobilfunk</dt><dd>4G LTE · SIM-Schacht</dd></div>
+<div><dt>Firmware</dt><dd>V001 · Android 16</dd></div>
+</dl>
+<a class="action" href="#start">Modell prüfen ↓</a>
+<a class="secondary" href="#esim">SIM und eSIM →</a>
+</div>
+</div>
+<div class="guide"><div class="wrap layout">
+<details open><summary>Inhalt</summary><nav aria-label="Kapitel">
+<a href="#start"><small>01</small>Modell erkennen</a>
 <a href="#hardware"><small>02</small>Hardware</a>
 <a href="#firmware"><small>03</small>Firmware-Verzeichnis</a>
 <a href="#oem"><small>04</small>Wer baut das Tablet?</a>
 <a href="#ota"><small>05</small>Update-Dienst</a>
 <a href="#esim"><small>06</small>LTE und eSIM</a>
 <a href="#boot"><small>07</small>Bootloader und Partitionen</a>
-<a href="#rom"><small>08</small>Custom-ROM-Machbarkeit</a>
+<a href="#rom"><small>08</small>Custom-ROMs</a>
 <a href="#help"><small>09</small>Fehlersuche</a>
-<a href="#roadmap"><small>10</small>Offene Aufgaben</a></aside><article>
+<a href="#roadmap"><small>10</small>Offene Aufgaben</a>
+</nav></details>
+<article>
 <section id="start">
 <h2><small>01</small>Modell erkennen</h2>
-<p>Öffne Einstellungen → Über das Tablet → Build-Nummer. Das getestete Lidl-Gerät zeigt V10E_LTE_464_V001_20260827. Falls dein Wert abweicht, halte ihn vor dem Vergleich fest.</p>
+<p>Öffne Einstellungen → Über das Tablet → Build-Nummer. Das getestete Lidl-Gerät zeigt <code>V10E_LTE_464_V001_20260827</code>. Falls dein Wert abweicht, halte ihn vor dem Vergleich fest.</p>
 <p>Auch ältere T606-Tablets heissen V10E. Das V10A ist ein eigenes Modell. Vergleiche Prozessor, Produktcode und Build, bevor du Hinweise anderer Besitzer übernimmst.</p>
 
+<p>Lidl nennt im Angebotstext V10A LTE-464. Das Energielabel bei Lidl und die Modellangabe unseres Tablets zeigen V10E LTE-464.</p>
+<a href="https://www.lidl.de/p/vale-tablet-10-lte/p11111569">Lidl-Angebot ↗</a>
+<a href="https://www.giga.de/tech/lidl-verkauft-heute-ein-android-tablet-mit-lte-zum-sparpreis--01KC1JEBGE2FVN9SCYB0A0RCV9">GIGA ↗</a>
+<a href="https://www.nacionale.com/de/articles/lidl-tablet-angebot-aktuell-vale-10-zoll-lte-79-99-euro-filiale-ab-21-dezember">Nacionale ↗</a>
 <a href="https://www.vale.de/downloads">VALE ↗</a></section>
 <section id="hardware">
 <h2><small>02</small>Hardware</h2>
@@ -39,7 +94,7 @@ VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys<
 <a href="https://www.ctnt-cert.com/uploads/allimg/20250811/1-250Q114413D03.pdf">NST · V10A ↗</a>
 <a href="https://github.com/beebono/rg-rotate-linux">RG Rotate ↗</a>
 <a href="https://discovery.patsnap.com/company/shenzhen-incar-technology/">PatSnap ↗</a><h3 id="incar">Incar und Adups · Modellvergleich</h3>
-<p><strong>2026-12-22 · Kein verifizierter Zwilling und kein Wiederherstellungsabbild für V001 gefunden.</strong> Die drei Modelle unten teilen einen Incar-Signaturnachweis. Alle drei verlinkten Geekbench-Messungen melden ums9230_6h10. Unser T610 meldet ums512_1h10. Die Messungen gelten für einzelne Geräte. Regionale Revisionen können abweichen.</p>
+<p><strong>22.12.2026 · Kein verifizierter Zwilling und kein Wiederherstellungsabbild für V001 gefunden.</strong> Die drei Modelle unten teilen einen Incar-Signaturnachweis. Alle drei verlinkten Geekbench-Messungen melden ums9230_6h10. Unser T610 meldet ums512_1h10. Die Messungen gelten für einzelne Geräte. Regionale Revisionen können abweichen.</p>
 <p><a href="https://otachecker.com/cert/dd15c3d6c6be43c52327380170673857b3a1697ee9bac15c34c9b1974de833f1">Incar-Zertifikatsindex</a> · Erfasste Delta-Pakete mit jeweils eigener Ausgangsversion. Der Modellname führt zum Hardwarebeleg, die Version zum Paketeintrag.</p>
 <ul>
 <li><a href="https://browser.geekbench.com/v7/cpu/1034135">ECOPAD C5Pro</a> · C5Pro_EEA · <a href="https://otachecker.com/ota/7533/ECOPAD-C5Pro-20260203-to-20260907">20260203 → 20260907</a> (62,01 MB)</li>
@@ -80,7 +135,7 @@ DD15C3D6C6BE43C52327380170673857B3A1697EE9BAC15C34C9B1974DE833F1</pre>
 
 </section>
 <section id="rom">
-<h2><small>08</small>Custom-ROM-Machbarkeit</h2>
+<h2><small>08</small>Custom-ROMs</h2>
 <p>ARM64 und Treble machen eine GSI für die Forschung interessant. Keine GSI wurde getestet. Uns fehlen ein verifizierter LineageOS-Build, passende Kernelquellen und ein Device Tree für dieses Modell.</p>
 <p>Bleib beim Originalsystem, solange Wiederherstellung und offizielle Entsperrbarkeit ungeklärt sind. Andere Images könnten LTE, WLAN, Bluetooth, Audio, Kameras, Touch oder Streaming-DRM beeinträchtigen.</p>
 
@@ -95,9 +150,15 @@ adb -d shell getprop ro.soc.model</pre>
 <a href="https://developer.android.com/tools/releases/platform-tools">Platform Tools ↗</a>
 <a href="https://github.com/its-me-prash/vale-v10e-lte-464/blob/main/scripts/Inventory.ps1">PowerShell ↗</a></section>
 <section id="roadmap">
+
 <h2><small>10</small>Offene Aufgaben</h2>
+<p id="privacy"><strong>Gerätedaten schützen</strong> Veröffentliche niemals IMEI, EID, ICCID, IMSI, Seriennummern, Android-ID, MAC-Adressen, Telefonnummern oder eSIM-Codes. Keine Rohlogs, Geräteetiketten, QR-Codes oder vollständigen Inventare hochladen. Teile nur Modell, Build und den relevanten Befund. Prüfe auch Bilder und Metadaten vor dem Teilen.</p>
 <p>Zuerst ein zweites T610-Gerät vergleichen. Danach eine offizielle Wiederherstellungsquelle dokumentieren und den Fertiger anhand modellspezifischer Belege prüfen. Adaptertests pro Steckplatz und Build sammeln. Nutze Issues für Befunde und Discussions für Fragen.</p>
 
 <a href="https://github.com/its-me-prash/vale-v10e-lte-464/issues/new/choose">Issues ↗</a>
 <a href="https://github.com/its-me-prash/vale-v10e-lte-464/discussions">Discussions ↗</a></section>
-</article></main><footer><a href="#start">Zum Anfang</a> Unabhängiges Community-Projekt · 2026-12-22</footer></body></html>
+</article>
+</div></div>
+</main>
+<footer class="wrap">Unabhängiges Geräte-Wiki · Stand 22.12.2026 <a href="#privacy">Datenschutz</a> <a href="#top">Nach oben ↑</a></footer>
+</body></html>

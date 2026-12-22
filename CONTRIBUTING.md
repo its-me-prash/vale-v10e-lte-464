@@ -15,3 +15,13 @@ Nutze die Google Platform Tools auf dem PC mit adb.exe im PATH. Schliesse nur ei
 Review the JSON locally. Share only relevant fields. Never upload firmware binaries, raw logs, serial numbers, SIM identifiers, account data or personal screenshots.
 
 Prüfe das JSON lokal und teile nur relevante Felder. Keine Firmwaredateien, Rohlogs, Seriennummern, SIM-Kennungen, Kontodaten oder privaten Screenshots hochladen.
+
+**Privacy / Datenschutz**
+
+Never publish IMEI, EID, ICCID, IMSI, serial numbers, Android ID, MAC addresses, phone numbers or eSIM codes. Do not upload raw logs, device labels, QR codes or full inventories. Share only the model, build and relevant finding. Check images and metadata before sharing.
+
+Veröffentliche niemals IMEI, EID, ICCID, IMSI, Seriennummern, Android-ID, MAC-Adressen, Telefonnummern oder eSIM-Codes. Keine Rohlogs, Geräteetiketten, QR-Codes oder vollständigen Inventare hochladen. Teile nur Modell, Build und den relevanten Befund. Prüfe auch Bilder und Metadaten vor dem Teilen.
+
+Before committing, stage only reviewed files and run **node scripts/privacy.cjs --history**. Stop on any warning. This local pattern check cannot identify every serial number or inspect remote images. Review manually as well.
+
+Vor dem Commit nur geprüfte Dateien vormerken und **node scripts/privacy.cjs --history** ausführen. Bei Treffern stoppen. Die lokale Musterprüfung erkennt nicht jede Seriennummer und prüft keine externen Bilder. Zusätzlich manuell kontrollieren.
