@@ -91,7 +91,15 @@ VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys<
 
 <a href="https://www.ctnt-cert.com/uploads/allimg/20250811/1-250Q114413D03.pdf">NST · V10A ↗</a>
 <a href="https://github.com/beebono/rg-rotate-linux">RG Rotate ↗</a>
-<a href="https://discovery.patsnap.com/company/shenzhen-incar-technology/">PatSnap ↗</a><h3 id="incar">Incar and Adups · Model comparison</h3>
+<a href="https://discovery.patsnap.com/company/shenzhen-incar-technology/">PatSnap ↗</a>
+<h3 id="incar-company">What is known about Incar?</h3>
+<p>The strongest candidate for system integration is Shenzhen Incar Technology Co., Ltd. Field 73 of two Chinese patent documents names the same holder <span lang="zh-Hans">深圳市英卡科技有限公司</span>. One covers the handling of tablet mainboards in production, the other tablet management.</p>
+<p>A filing hosted by the Shenzhen Stock Exchange describes a site visit on pages 29–30. It identifies the company as a developer, manufacturer and supplier of mainboards for tablets and wearables. The filing establishes that capability without identifying the V10E board supplier or final assembly plant.</p>
+<a href="https://reportdocs.static.szse.cn/UpFiles/rasinfodisc/RAS_0001738980337A3FE53EE1625794913F.pdf#page=29">Exchange filing, pp. 29–30 ↗</a>
+<a href="https://patentimages.storage.googleapis.com/2d/7a/de/454b2c4251279a/CN215363754U.pdf">CN215363754U ↗</a>
+<a href="https://patentimages.storage.googleapis.com/6f/1c/e0/cb9b6e8e7d7319/CN119095088B.pdf">CN119095088B ↗</a>
+<a href="https://patents.google.com/patent/CN215363754U/en">English assignee record ↗</a>
+<h3 id="incar">Incar and Adups · Model comparison</h3>
 <p><strong>22 Dec 2026 · No verified twin or recovery image for V001.</strong> The three models below share an Incar signing record. All three linked Geekbench samples report ums9230_6h10. The VALE T610 reports ums512_1h10. Benchmark records identify samples, not every regional revision.</p>
 <p><a href="https://otachecker.com/cert/dd15c3d6c6be43c52327380170673857b3a1697ee9bac15c34c9b1974de833f1">Incar certificate index</a> · Indexed incremental packages, each requiring its own starting build. The model links lead to hardware records. The version links lead to package references.</p>
 <ul>
@@ -112,7 +120,7 @@ VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys<
 <li><strong>Blackview Tab 15.</strong> The <a href="https://browser.geekbench.com/v6/cpu/19072452">board code</a> matches. According to <a href="https://store.blackview.hk/products/tab15-price">Blackview</a> the T610 tablet has a 10.5-inch screen, 8 GB RAM and 128 GB storage. The V10E has a 10.1-inch screen, 4 GB physical RAM and 64 GB storage.</li>
 <li><strong>Blackview WAVE 3.</strong> <a href="https://browser.geekbench.com/v7/gpu/293237">Geekbench</a> also reports Android 16, T610 and the same board code. The <a href="https://www.blackview.hk/products/item/wave-3">manufacturer</a> identifies it as a 7-inch phone with a 1280 × 720 screen.</li>
 <li><strong>LAVA LZX422.</strong> Google lists the <a href="https://browser.geekbench.com/v6/cpu/18720120">benchmark match</a> as the Smart 4 Pro. <a href="https://www.gsmchoice.com/en/catalogue/lava/smart-4-pro/">GSMchoice</a> identifies a 6.75-inch smartphone with a 720 × 1570 display.</li>
-<li><strong>PROTON Power 60.</strong> Google confirms device code <code>Power_60</code>. <a href="https://browser.geekbench.com/v6/cpu/19349497">Geekbench</a> reports Android 16, T610, ums512_1h10 and 3.66 GB of visible RAM. Even the form factor remains open. Display specifications, dimensions and PCB revision remain unverified.</li>
+<li><strong>PROTON Power 60.</strong> Google confirms device code <code>Power_60</code>. <a href="https://browser.geekbench.com/v6/cpu/19349497">Geekbench</a> reports Android 16, T610, ums512_1h10 and 3.66 GB of visible RAM. Even the form factor remains open. Display specifications, dimensions and PCB revision remain unverified. No link between Power_60 and Incar has been verified. Neither a shared OTA certificate nor a matching VALE product code is documented for the PROTON.</li>
 </ul>
 <p><strong>Why Blackview appears in the TABWEE T90 records</strong></p>
 <p>The <a href="https://otachecker.com/device/TABWEE/T90">T90 catalog</a> lists two successive incremental updates. The Incar index above lists the first. The second appears in the <a href="https://otachecker.com/cert/c8be8fc1c5e1503fcd28306d21f7f1ff6e4ae4f27b35af2d098fb0cbe870d025?pg=3">Blackview certificate index</a>.</p>
@@ -126,6 +134,8 @@ ro.build.display.id V10E_LTE_464_V001_20260827
 ro.fota.version     V10E_LTE_464_V001_20260827-1421</pre>
 <p>VALE lists specifications, guides and declarations for 2023 and 2025. Those entries offer no recovery package for the 2026 promotion. A delta starting at V001 requires V001 to be installed already. Restoring V001 requires a verified full image targeting that build and hardware revision.</p>
 <p><a href="https://www.vale.de/downloads">VALE downloads ↗</a></p>
+<p>No verified public VALE package is known for V001. The fingerprint increment <code>20260819</code> and the version date <code>20260827</code> both belong to the tested unit. A full OTA package for updating a running device and a factory image for recovering a tablet that cannot boot serve different purposes.</p>
+<a href="https://source.android.com/docs/core/ota/tools">Android OTA package types ↗</a>
 </section>
 <section id="ota">
 <h2><small>05</small>Update service</h2>
@@ -146,8 +156,20 @@ DD15C3D6C6BE43C52327380170673857B3A1697EE9BAC15C34C9B1974DE833F1</pre>
 <section id="boot">
 <h2><small>07</small>Bootloader and partitions</h2>
 <p>Locked · flash.locked=1, vbmeta=locked, Verified Boot green, verity enforcing. The unlock-support property was empty. Official unlock support remains unknown.</p>
-<p>Virtual A/B, active slot _a, dynamic partitions and super confirmed. Paired names include boot, init_boot, vendor_boot, dtb, dtbo, vbmeta and l_modem. Only partition names were inspected.</p>
+<p>Virtual A/B, active slot _a, dynamic partitions and super confirmed. Paired names include boot, init_boot, vendor_boot, dtb, dtbo, vbmeta and l_modem. The checks covered names and permissions.</p>
 
+<h3 id="adb-backup">Can ADB back up the stock firmware?</h3>
+<p><strong>On V001, normal USB debugging access is insufficient for a full firmware image.</strong> The ADB shell ran as user 2000 on a production build (<code>user</code>, <code>ro.debuggable=0</code>) with SELinux enforcing.</p>
+<p>Two permission checks on active slot A gave the same result. All seven block devices were present. For each one, <code>test -r</code> reported no read access.</p>
+<ul>
+<li><code>/dev/block/by-name/</code> · boot_a, init_boot_a, vendor_boot_a, vbmeta_a, super</li>
+<li><code>/dev/block/mapper/</code> · system_a, vendor_a</li>
+</ul>
+<p>The same check returned readable for <code>/proc/meminfo</code>, <code>/system/bin/sh</code> and <code>/dev/null</code>. No partition contents were read. These results apply to the tested firmware and ordinary ADB shell.</p>
+<p><code>adb pull</code> can copy accessible files. A collection of these files lacks the complete boot images and partition layout. Even a copy of <code>super</code> alone would omit the separate boot partitions.</p>
+<a href="https://developer.android.com/tools/adb">Android Debug Bridge ↗</a>
+<a href="https://source.android.com/docs/core/ota/virtual_ab">Virtual A/B ↗</a>
+<a href="#stock-check">V001 firmware packages ↑</a>
 </section>
 <section id="rom">
 <h2><small>08</small>Custom ROM feasibility</h2>
