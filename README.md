@@ -4,6 +4,8 @@
 
 Independent documentation for the Lidl tablet. Measurements come from one unit running Android 16.
 
+[Incar and Adups · Model comparison](https://its-me-prash.github.io/vale-v10e-lte-464/index.html#incar)
+
 **V10E_464_LTE · ums512_1h10 · V10E_LTE_464_V001_20260827**
 
 The V10E name also appears on older T606 tablets. V10A is a separate model. Match the processor, product code and build before using advice from another owner.

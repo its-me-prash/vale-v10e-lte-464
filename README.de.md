@@ -4,6 +4,8 @@
 
 Unabhängige Dokumentation zum Lidl-Tablet. Die Messwerte stammen von einem Gerät mit Android 16.
 
+[Incar und Adups · Modellvergleich](https://its-me-prash.github.io/vale-v10e-lte-464/de.html#incar)
+
 **V10E_464_LTE · ums512_1h10 · V10E_LTE_464_V001_20260827**
 
 Auch ältere T606-Tablets heissen V10E. Das V10A ist ein eigenes Modell. Vergleiche Prozessor, Produktcode und Build, bevor du Hinweise anderer Besitzer übernimmst.

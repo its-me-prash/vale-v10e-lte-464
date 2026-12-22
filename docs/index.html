@@ -38,7 +38,25 @@ VALE/V10E_464_LTE/V10E_464_LTE:16/BP2A.250605.031.A3/20260819:user/release-keys<
 
 <a href="https://www.ctnt-cert.com/uploads/allimg/20250811/1-250Q114413D03.pdf">NST · V10A ↗</a>
 <a href="https://github.com/beebono/rg-rotate-linux">RG Rotate ↗</a>
-<a href="https://discovery.patsnap.com/company/shenzhen-incar-technology/">PatSnap ↗</a></section>
+<a href="https://discovery.patsnap.com/company/shenzhen-incar-technology/">PatSnap ↗</a><h3 id="incar">Incar and Adups · Model comparison</h3>
+<p><strong>2026-12-22 · No verified twin or recovery image for V001.</strong> The three models below share an Incar signing record. All three linked Geekbench samples report ums9230_6h10. Our T610 reports ums512_1h10. Benchmark records identify samples, not every regional revision.</p>
+<p><a href="https://otachecker.com/cert/dd15c3d6c6be43c52327380170673857b3a1697ee9bac15c34c9b1974de833f1">Incar certificate index</a> · Indexed incremental packages, each requiring its own starting build. The model links lead to hardware records. The version links lead to package references.</p>
+<ul>
+<li><a href="https://browser.geekbench.com/v7/cpu/1034135">ECOPAD C5Pro</a> · C5Pro_EEA · <a href="https://otachecker.com/ota/7533/ECOPAD-C5Pro-20260203-to-20260907">20260203 → 20260907</a> (62.01 MB)</li>
+<li><a href="https://browser.geekbench.com/v7/cpu/534961">SVITOO P11_T</a> · P11_T_US · <a href="https://filehunts.com/devices/svitoo/p11-t/">20251126 → 20260319</a> (71.3 MB)</li>
+<li><a href="https://browser.geekbench.com/v7/cpu/1092088">TABWEE T90</a> · T90_US · <a href="https://otachecker.com/device/TABWEE/T90">20250701 → 20251114</a> (464.28 MB)</li>
+</ul>
+<p>ECOPAD shares Android build ID BP2A.250605.031.A3 with VALE, but the product and fingerprint differ. The T90 index mixes US and EEA labels and lists both Incar and blackview. Its <a href="https://otachecker.com/ota/5056/TABWEE-T90-20251114-to-20260414">later T90 update</a> lists android.googleapis.com. Neither the certificate nor the Adups strings in the VALE app establish a shared update server or factory.</p>
+<h3>Closer platform matches</h3>
+<p>These samples share T610 and ums512_1h10 with VALE.</p>
+<ul>
+<li><a href="https://browser.geekbench.com/v7/cpu/1007017">Teclast P50T</a> · <a href="https://en.teclast.com/P/P50T">11″</a></li>
+<li><a href="https://browser.geekbench.com/v7/cpu/1008849">ALLDOCUBE iPlay 80 mini</a> · <a href="https://www.alldocube.com/en/parm/iplay80mini-parm/">8.68″ · 800 × 1340</a></li>
+<li><a href="https://browser.geekbench.com/v6/cpu/19349497">PROTON Power 60</a> · <a href="https://browser.geekbench.com/v6/cpu/18720120">LAVA LZX422</a> · PCB and peripherals unknown</li>
+</ul>
+<p>The first two screen sizes differ from the 10.1″ VALE. For the other candidates we need PCB revision, panel, touch controller and radio evidence. No cross-flashing.</p>
+<p>Search scope · <a href="https://www.vale.de/downloads">VALE</a>, OTAChecker, FileHunts, public web results for V10E_464_LTE, V10E_LTE_464_V001_20260827 and V10E_LTE_464_V001_20260827-1421. No verified VALE full package or delta found. Public metadata only. No package was downloaded or independently verified.</p>
+</section>
 <section id="ota">
 <h2><small>05</small>Update service</h2>
 <p>com.incar.update 5.30 (216) contains references to fota5p.adups.cn and fota5p.adups.com. This suggests Adups technology. No live traffic was inspected. LocalSdUpdate.zip appears in the app, but accepted package formats are unconfirmed.</p>
